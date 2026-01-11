@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+motor
+pyjwt
+passlib[bcrypt]
+python-dotenv
+livekit-api
+python-multipart
+email-validator
